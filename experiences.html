@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiences | The Zenith</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            dark: '#0A0A0A',
+                            charcoal: '#1A1A1A',
+                            cream: '#F5F5F0',
+                            gray: '#888888'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-experiences': "linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1571896349842-6e53ce41be03?q=80&w=1920&auto=format&fit=crop')",
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 py-4 bg-black/90 backdrop-blur-md shadow-lg" id="navbar">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold tracking-widest text-brand-gold">THE ZENITH</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html"
+                    class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors text-gray-300">Home</a>
+                <a href="rooms.html"
+                    class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors text-gray-300">Rooms
+                    & Suites</a>
+                <a href="dining.html"
+                    class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors text-gray-300">Dining</a>
+                <a href="experiences.html"
+                    class="text-sm uppercase tracking-wider text-brand-gold transition-colors">Experiences</a>
+                <a href="contact.html"
+                    class="py-2 px-6 border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-brand-dark transition-all text-sm uppercase tracking-wider">Book
+                    Now</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white focus:outline-none"
+                onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-brand-dark absolute w-full left-0 top-full border-t border-white/10"
+            id="mobile-menu">
+            <div class="flex flex-col p-6 space-y-4">
+                <a href="index.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Home</a>
+                <a href="rooms.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Rooms & Suites</a>
+                <a href="dining.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Dining</a>
+                <a href="experiences.html" class="text-sm uppercase tracking-wider text-brand-gold">Experiences</a>
+                <a href="contact.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header
+        class="h-[60vh] md:h-[50vh] flex items-center justify-center bg-hero-experiences bg-cover bg-center bg-no-repeat relative">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="relative z-10 text-center px-4 pt-20">
+            <h1 class="text-5xl md:text-6xl font-serif text-white mb-4">Unforgettable Moments</h1>
+            <p class="text-brand-gold uppercase tracking-[0.2em] text-sm md:text-base">Curated Experiences Just For You
+            </p>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-6 py-20 space-y-32">
+
+        <!-- Spa -->
+        <div class="flex flex-col md:flex-row gap-16 items-center">
+            <div class="md:w-1/2 relative group">
+                <div
+                    class="absolute inset-0 bg-brand-gold transform rotate-3 scale-95 opacity-50 group-hover:rotate-0 transition-transform duration-500 rounded-sm">
+                </div>
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1000&auto=format&fit=crop"
+                    class="relative z-10 w-full rounded-sm shadow-2xl grayscale group-hover:grayscale-0 transition-all duration-700">
+            </div>
+            <div class="md:w-1/2">
+                <h3 class="text-4xl font-serif text-white mb-6">The Serenity Spa</h3>
+                <p class="text-gray-400 leading-relaxed mb-6 font-light">
+                    Retreat into a sanctuary of peace. Our spa offers a blend of ancient healing traditions and modern
+                    wellness therapies. From deep tissue massages to rejuvenating facials, every treatment is designed
+                    to restore balance to your mind and body.
+                </p>
+                <div class="grid grid-cols-2 gap-4 text-sm text-gray-500 font-medium">
+                    <div class="flex items-center space-x-2"><span
+                            class="text-brand-gold">•</span><span>Aromatherapy</span></div>
+                    <div class="flex items-center space-x-2"><span class="text-brand-gold">•</span><span>Hot Stone
+                            Massage</span></div>
+                    <div class="flex items-center space-x-2"><span class="text-brand-gold">•</span><span>Hydrotherapy
+                            Pool</span></div>
+                    <div class="flex items-center space-x-2"><span class="text-brand-gold">•</span><span>Yoga
+                            Studio</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pool -->
+        <div class="flex flex-col md:flex-row-reverse gap-16 items-center">
+            <div class="md:w-1/2 relative group">
+                <div
+                    class="absolute inset-0 bg-brand-gold transform -rotate-3 scale-95 opacity-50 group-hover:rotate-0 transition-transform duration-500 rounded-sm">
+                </div>
+                <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?q=80&w=1000&auto=format&fit=crop"
+                    class="relative z-10 w-full rounded-sm shadow-2xl grayscale group-hover:grayscale-0 transition-all duration-700">
+            </div>
+            <div class="md:w-1/2 text-right md:text-left">
+                <h3 class="text-4xl font-serif text-white mb-6">Infinity Pool & Cabanas</h3>
+                <p class="text-gray-400 leading-relaxed mb-6 font-light">
+                    Float above the horizon in our temperature-controlled infinity pool. Relax in a private cabana with
+                    personalized service, fresh fruit platters, and chilled towels. It's the perfect spot to watch the
+                    sun dip below the ocean.
+                </p>
+                <div class="grid grid-cols-2 gap-4 text-sm text-gray-500 font-medium md:text-left text-right">
+                    <div
+                        class="flex items-center justify-end md:justify-start space-x-2 md:flex-row-reverse md:space-x-reverse">
+                        <span>Poolside Bar</span><span class="text-brand-gold">•</span></div>
+                    <div
+                        class="flex items-center justify-end md:justify-start space-x-2 md:flex-row-reverse md:space-x-reverse">
+                        <span>Private Cabanas</span><span class="text-brand-gold">•</span></div>
+                    <div
+                        class="flex items-center justify-end md:justify-start space-x-2 md:flex-row-reverse md:space-x-reverse">
+                        <span>Towel Service</span><span class="text-brand-gold">•</span></div>
+                    <div
+                        class="flex items-center justify-end md:justify-start space-x-2 md:flex-row-reverse md:space-x-reverse">
+                        <span>Adults Only Zone</span><span class="text-brand-gold">•</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Weddings -->
+        <div class="bg-brand-charcoal p-12 text-center rounded-sm">
+            <h3 class="text-4xl font-serif text-brand-gold mb-4">Weddings & Events</h3>
+            <p class="text-gray-300 max-w-2xl mx-auto mb-8 font-light">
+                Create memories that last a lifetime. Whether it's a grand ballroom celebration or an intimate beach
+                ceremony, our event planners will handle every detail with precision and grace.
+            </p>
+            <a href="contact.html"
+                class="inline-block border-b border-brand-gold text-brand-gold pb-1 uppercase tracking-widest text-xs hover:text-white hover:border-white transition-all">Plan
+                Your Event</a>
+        </div>
+
+    </div>
+
+    <!-- Footer (Short Version) -->
+    <footer class="bg-black text-white py-12 border-t border-white/10 text-center">
+        <p class="text-xs text-gray-500 uppercase tracking-wider">&copy; 2024 The Zenith Hotels & Resorts. All Rights
+            Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

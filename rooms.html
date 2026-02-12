@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites | The Zenith</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            dark: '#0A0A0A',
+                            charcoal: '#1A1A1A',
+                            cream: '#F5F5F0',
+                            gray: '#888888'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-rooms': "linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=1920&auto=format&fit=crop')",
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 py-4 bg-black/90 backdrop-blur-md shadow-lg" id="navbar">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold tracking-widest text-brand-gold">THE ZENITH</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html"
+                    class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors text-gray-300">Home</a>
+                <a href="rooms.html" class="text-sm uppercase tracking-wider text-brand-gold transition-colors">Rooms &
+                    Suites</a>
+                <a href="dining.html"
+                    class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors text-gray-300">Dining</a>
+                <a href="experiences.html"
+                    class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors text-gray-300">Experiences</a>
+                <a href="contact.html"
+                    class="py-2 px-6 border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-brand-dark transition-all text-sm uppercase tracking-wider">Book
+                    Now</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white focus:outline-none"
+                onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-brand-dark absolute w-full left-0 top-full border-t border-white/10"
+            id="mobile-menu">
+            <div class="flex flex-col p-6 space-y-4">
+                <a href="index.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Home</a>
+                <a href="rooms.html" class="text-sm uppercase tracking-wider text-brand-gold">Rooms & Suites</a>
+                <a href="dining.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Dining</a>
+                <a href="experiences.html"
+                    class="text-sm uppercase tracking-wider hover:text-brand-gold">Experiences</a>
+                <a href="contact.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header
+        class="h-[60vh] md:h-[50vh] flex items-center justify-center bg-hero-rooms bg-cover bg-center bg-no-repeat relative">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="relative z-10 text-center px-4 pt-20">
+            <h1 class="text-5xl md:text-6xl font-serif text-white mb-4">Accommodations</h1>
+            <p class="text-brand-gold uppercase tracking-[0.2em] text-sm md:text-base">Designed for Comfort & Elegance
+            </p>
+        </div>
+    </header>
+
+    <!-- Room List -->
+    <section class="py-20 bg-brand-dark container mx-auto px-6 space-y-24">
+
+        <!-- Room 1 -->
+        <div class="flex flex-col md:flex-row gap-10 items-center group">
+            <div class="md:w-1/2 overflow-hidden rounded-sm relative">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1200&auto=format&fit=crop"
+                    class="w-full h-96 object-cover transform group-hover:scale-105 transition-transform duration-700 grayscale hover:grayscale-0">
+                <div
+                    class="absolute top-4 left-4 bg-brand-gold text-brand-dark px-3 py-1 uppercase text-xs font-bold tracking-wider">
+                    Most Popular</div>
+            </div>
+            <div class="md:w-1/2 space-y-6">
+                <h2 class="text-3xl md:text-4xl font-serif text-white">Deluxe Ocean View</h2>
+                <p class="text-gray-400 font-light leading-relaxed">Wake up to the sound of waves in our spacious Deluxe
+                    Rooms. Featuring a private balcony, king-sized bed, and modern amenities wrapped in contemporary
+                    design.</p>
+                <div class="flex flex-wrap gap-4 text-xs text-brand-gold uppercase tracking-wider">
+                    <span class="border border-white/10 px-3 py-1 rounded-full">Kyoto Bedding</span>
+                    <span class="border border-white/10 px-3 py-1 rounded-full">Rain Shower</span>
+                    <span class="border border-white/10 px-3 py-1 rounded-full">55" Smart TV</span>
+                </div>
+                <div class="flex items-end justify-between border-t border-white/10 pt-6">
+                    <div>
+                        <span class="text-3xl font-serif text-white">$450</span>
+                        <span class="text-gray-500 text-sm">/ night</span>
+                    </div>
+                    <a href="contact.html"
+                        class="px-8 py-3 bg-white text-brand-dark hover:bg-brand-gold transition-colors uppercase font-bold text-xs tracking-wider">Book
+                        This Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 2 -->
+        <div class="flex flex-col md:flex-row-reverse gap-10 items-center group">
+            <div class="md:w-1/2 overflow-hidden rounded-sm">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200&auto=format&fit=crop"
+                    class="w-full h-96 object-cover transform group-hover:scale-105 transition-transform duration-700 grayscale hover:grayscale-0">
+            </div>
+            <div class="md:w-1/2 space-y-6 text-right md:text-left">
+                <!-- Mobile center alignment maybe better but keeping aesthetic -->
+                <h2 class="text-3xl md:text-4xl font-serif text-white">Executive Suite</h2>
+                <p class="text-gray-400 font-light leading-relaxed">Ideal for business or leisure, the Executive Suite
+                    offers a separate living area, work desk, and a luxurious marble bathroom with a soaking tub.</p>
+                <div
+                    class="flex flex-wrap gap-4 text-xs text-brand-gold uppercase tracking-wider justify-end md:justify-start">
+                    <span class="border border-white/10 px-3 py-1 rounded-full">Living Area</span>
+                    <span class="border border-white/10 px-3 py-1 rounded-full">Soaking Tub</span>
+                    <span class="border border-white/10 px-3 py-1 rounded-full">Espresso Machine</span>
+                </div>
+                <div class="flex items-end justify-between border-t border-white/10 pt-6 flex-row-reverse md:flex-row">
+                    <div>
+                        <span class="text-3xl font-serif text-white">$850</span>
+                        <span class="text-gray-500 text-sm">/ night</span>
+                    </div>
+                    <a href="contact.html"
+                        class="px-8 py-3 bg-white text-brand-dark hover:bg-brand-gold transition-colors uppercase font-bold text-xs tracking-wider">Book
+                        This Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="flex flex-col md:flex-row gap-10 items-center group">
+            <div class="md:w-1/2 overflow-hidden rounded-sm relative">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop"
+                    class="w-full h-96 object-cover transform group-hover:scale-105 transition-transform duration-700 grayscale hover:grayscale-0">
+                <div
+                    class="absolute top-4 left-4 bg-brand-gold text-brand-dark px-3 py-1 uppercase text-xs font-bold tracking-wider">
+                    Signature</div>
+            </div>
+            <div class="md:w-1/2 space-y-6">
+                <h2 class="text-3xl md:text-4xl font-serif text-white">The Royal Penthouse</h2>
+                <p class="text-gray-400 font-light leading-relaxed">The pinnacle of luxury. Taking up the entire top
+                    floor, the Penthouse features 3 bedrooms, a private terrace with a jacuzzi, dining room, and butler
+                    service 24/7.</p>
+                <div class="flex flex-wrap gap-4 text-xs text-brand-gold uppercase tracking-wider">
+                    <span class="border border-white/10 px-3 py-1 rounded-full">3 Bedrooms</span>
+                    <span class="border border-white/10 px-3 py-1 rounded-full">Private Terrace</span>
+                    <span class="border border-white/10 px-3 py-1 rounded-full">Butler Service</span>
+                </div>
+                <div class="flex items-end justify-between border-t border-white/10 pt-6">
+                    <div>
+                        <span class="text-3xl font-serif text-white">$2,500</span>
+                        <span class="text-gray-500 text-sm">/ night</span>
+                    </div>
+                    <a href="contact.html"
+                        class="px-8 py-3 bg-brand-gold text-brand-dark hover:bg-white transition-colors uppercase font-bold text-xs tracking-wider">Inquire
+                        Now</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer (Short Version) -->
+    <footer class="bg-black text-white py-12 border-t border-white/10 text-center">
+        <p class="text-xs text-gray-500 uppercase tracking-wider">&copy; 2024 The Zenith Hotels & Resorts. All Rights
+            Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

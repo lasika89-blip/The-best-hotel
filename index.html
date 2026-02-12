@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Zenith - 5 Star Luxury Hotel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            dark: '#0A0A0A',
+                            charcoal: '#1A1A1A',
+                            cream: '#F5F5F0',
+                            gray: '#888888'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1920&auto=format&fit=crop')",
+                        'room-suite': "url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?q=80&w=1920&auto=format&fit=crop')",
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif font-bold tracking-widest text-brand-gold">THE ZENITH</a>
+            
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors text-brand-gold">Home</a>
+                <a href="rooms.html" class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors">Rooms & Suites</a>
+                <a href="dining.html" class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors">Dining</a>
+                <a href="experiences.html" class="text-sm uppercase tracking-wider hover:text-brand-gold transition-colors">Experiences</a>
+                <a href="contact.html" class="py-2 px-6 border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-brand-dark transition-all text-sm uppercase tracking-wider">Book Now</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white focus:outline-none" id="mobile-menu-btn">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-brand-dark absolute w-full left-0 top-full border-t border-white/10" id="mobile-menu">
+            <div class="flex flex-col p-6 space-y-4">
+                <a href="index.html" class="text-sm uppercase tracking-wider text-brand-gold">Home</a>
+                <a href="rooms.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Rooms & Suites</a>
+                <a href="dining.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Dining</a>
+                <a href="experiences.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Experiences</a>
+                <a href="contact.html" class="text-sm uppercase tracking-wider hover:text-brand-gold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-fixed bg-no-repeat">
+        <div class="absolute inset-0 bg-black/30"></div>
+        <div class="relative z-10 text-center px-4 fade-in-up">
+            <p class="text-brand-gold uppercase tracking-[0.3em] mb-4 text-sm md:text-base">Experience The Extraordinary</p>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif mb-6 text-white text-shadow">A Sanctuary <br> of Serenity</h1>
+            <p class="max-w-xl mx-auto text-gray-200 mb-10 font-light leading-relaxed">Nestled between the ocean and the sky, The Zenith offers an escape into a world of unparalleled luxury and timeless elegance.</p>
+            <a href="#booking" class="inline-block py-4 px-10 bg-brand-gold text-brand-dark font-medium uppercase tracking-wider hover:bg-white transition-all duration-300">Discover More</a>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Booking Section -->
+    <section id="booking" class="relative -mt-24 z-20 container mx-auto px-4 mb-20">
+        <div class="glass-panel p-6 md:p-10 rounded-sm shadow-2xl">
+            <form class="grid grid-cols-1 md:grid-cols-4 gap-6 items-end" onsubmit="event.preventDefault(); alert('Availability check mocked!');">
+                <div class="space-y-2">
+                    <label class="block text-xs uppercase tracking-wider text-gray-400">Check In</label>
+                    <input type="date" class="w-full bg-transparent border-b border-gray-500 py-2 text-white placeholder-gray-500 focus:outline-none focus:border-brand-gold transition-colors">
+                </div>
+                <div class="space-y-2">
+                    <label class="block text-xs uppercase tracking-wider text-gray-400">Check Out</label>
+                    <input type="date" class="w-full bg-transparent border-b border-gray-500 py-2 text-white placeholder-gray-500 focus:outline-none focus:border-brand-gold transition-colors">
+                </div>
+                <div class="space-y-2">
+                    <label class="block text-xs uppercase tracking-wider text-gray-400">Guests</label>
+                    <select class="w-full bg-transparent border-b border-gray-500 py-2 text-white focus:outline-none focus:border-brand-gold transition-colors [&>option]:text-black">
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4+ Guests</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full py-3 bg-brand-gold text-brand-dark font-bold uppercase tracking-wider hover:bg-white transition-colors">
+                    Check Availability
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="py-20 bg-brand-dark">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1000&auto=format&fit=crop" alt="Hotel Interior" class="w-full h-[600px] object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out">
+                        <div class="absolute -bottom-10 -right-10 w-64 h-64 border-2 border-brand-gold hidden md:block z-0"></div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-10">
+                    <span class="text-brand-gold text-sm uppercase tracking-widest mb-2 block">Our Story</span>
+                    <h2 class="text-4xl md:text-5xl font-serif mb-6 leading-tight">Redefining Luxury <br> Since 1920</h2>
+                    <p class="text-gray-400 leading-relaxed mb-6 font-light">
+                        The Zenith isn't just a hotel; it's a legacy of hospitality. Located on the pristine shores of the Pacific, we combine architectural grandeur with bespoke service. Every corner of our property is designed to whisper stories of elegance and calm.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed mb-8 font-light">
+                        From our Michelin-starred dining to our world-class spa, we invite you to immerse yourself in an experience that transcends the ordinary.
+                    </p>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Signature_sample.svg" alt="Signature" class="h-12 opacity-50 filter invert">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Preview -->
+    <section class="py-20 bg-brand-charcoal text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-brand-gold text-sm uppercase tracking-widest">Accommodation</span>
+                <h2 class="text-4xl font-serif mt-3">Rooms & Suites</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Room Card 1 -->
+                <div class="group relative overflow-hidden cursor-pointer">
+                    <div class="h-[500px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=800&auto=format&fit=crop" alt="Deluxe Room" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <h3 class="text-2xl font-serif mb-2 italic">Deluxe Ocean View</h3>
+                        <p class="text-gray-300 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500 translate-y-4 group-hover:translate-y-0">Starting from $450 / night</p>
+                        <a href="rooms.html" class="text-brand-gold hover:text-white uppercase text-xs tracking-widest border-b border-brand-gold pb-1 inline-block">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Room Card 2 -->
+                <div class="group relative overflow-hidden cursor-pointer">
+                    <div class="h-[500px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=800&auto=format&fit=crop" alt="Executive Suite" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <h3 class="text-2xl font-serif mb-2 italic">Executive Suite</h3>
+                        <p class="text-gray-300 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500 translate-y-4 group-hover:translate-y-0">Starting from $850 / night</p>
+                        <a href="rooms.html" class="text-brand-gold hover:text-white uppercase text-xs tracking-widest border-b border-brand-gold pb-1 inline-block">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Room Card 3 -->
+                <div class="group relative overflow-hidden cursor-pointer">
+                    <div class="h-[500px] overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=800&auto=format&fit=crop" alt="Penthouse" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <h3 class="text-2xl font-serif mb-2 italic">The Royal Penthouse</h3>
+                        <p class="text-gray-300 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500 translate-y-4 group-hover:translate-y-0">Starting from $2500 / night</p>
+                        <a href="rooms.html" class="text-brand-gold hover:text-white uppercase text-xs tracking-widest border-b border-brand-gold pb-1 inline-block">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="py-20 bg-brand-dark">
+        <div class="container mx-auto px-6">
+             <div class="text-center mb-16">
+                <span class="text-brand-gold text-sm uppercase tracking-widest">Our Services</span>
+                <h2 class="text-4xl font-serif mt-3 text-white">World Class Amenities</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6 border border-white/5 hover:border-brand-gold/30 transition-colors duration-300 rounded-sm">
+                    <div class="text-brand-gold mb-4 text-4xl">
+                        <i class="fas fa-water"></i> <!-- Using dummy visual for now, icon lib later -->
+                        <span>🏊</span>
+                    </div>
+                    <h4 class="text-lg font-serif text-white mb-2">Infinity Pool</h4>
+                    <p class="text-sm text-gray-500">Heated saltwater pool with panoramic ocean views.</p>
+                </div>
+                <div class="p-6 border border-white/5 hover:border-brand-gold/30 transition-colors duration-300 rounded-sm">
+                    <div class="text-brand-gold mb-4 text-4xl">
+                        <span>💆‍♀️</span>
+                    </div>
+                    <h4 class="text-lg font-serif text-white mb-2">Serenity Spa</h4>
+                    <p class="text-sm text-gray-500">Holistic treatments and massages from expert therapists.</p>
+                </div>
+                <div class="p-6 border border-white/5 hover:border-brand-gold/30 transition-colors duration-300 rounded-sm">
+                    <div class="text-brand-gold mb-4 text-4xl">
+                        <span>🍽️</span>
+                    </div>
+                    <h4 class="text-lg font-serif text-white mb-2">Fine Dining</h4>
+                    <p class="text-sm text-gray-500">Three award-winning restaurants serving global cuisine.</p>
+                </div>
+                <div class="p-6 border border-white/5 hover:border-brand-gold/30 transition-colors duration-300 rounded-sm">
+                    <div class="text-brand-gold mb-4 text-4xl">
+                        <span>🍸</span>
+                    </div>
+                    <h4 class="text-lg font-serif text-white mb-2">Rooftop Bar</h4>
+                    <p class="text-sm text-gray-500">Signature cocktails under the stars.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16 border-t border-white/10">
+        <div class="container mx-auto px-6">
+             <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                 <div>
+                     <a href="#" class="text-2xl font-serif font-bold tracking-widest text-brand-gold block mb-6">THE ZENITH</a>
+                     <p class="text-gray-500 text-sm leading-relaxed">
+                         123 Ocean Drive, Paradise City <br>
+                         Gold Coast, 90210
+                     </p>
+                     <p class="text-gray-500 text-sm mt-4">
+                         +1 (555) 123-4567 <br>
+                         reservations@thezenith.com
+                     </p>
+                 </div>
+                 <div>
+                     <h4 class="text-lg font-serif mb-6 text-white">Quick Links</h4>
+                     <ul class="space-y-3 text-sm text-gray-500">
+                         <li><a href="#" class="hover:text-brand-gold transition-colors">About Us</a></li>
+                         <li><a href="#" class="hover:text-brand-gold transition-colors">Rooms & Suites</a></li>
+                         <li><a href="#" class="hover:text-brand-gold transition-colors">Dining</a></li>
+                         <li><a href="#" class="hover:text-brand-gold transition-colors">Spa & Wellness</a></li>
+                     </ul>
+                 </div>
+                 <div>
+                     <h4 class="text-lg font-serif mb-6 text-white">Newsletter</h4>
+                     <p class="text-gray-500 text-sm mb-4">Subscribe for exclusive offers.</p>
+                     <div class="flex">
+                         <input type="email" placeholder="Your Email" class="bg-white/5 border border-white/10 px-4 py-2 text-sm w-full focus:outline-none focus:border-brand-gold text-white">
+                         <button class="bg-brand-gold px-4 py-2 text-brand-dark uppercase text-xs font-bold tracking-wider hover:bg-white transition-colors">Join</button>
+                     </div>
+                 </div>
+             </div>
+             <div class="border-t border-white/10 mt-12 pt-8 text-center text-xs text-gray-600 uppercase tracking-wider">
+                 &copy; 2024 The Zenith Hotels & Resorts. All Rights Reserved.
+             </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
